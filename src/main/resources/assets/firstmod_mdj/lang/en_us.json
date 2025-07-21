@@ -1,4 +1,11 @@
 {
   "item.firstmod_mdj.bismuth": "Bismuth",
-  "item.firstmod_mdj.raw_bismuth": "Raw Bismuth"
+  "item.firstmod_mdj.raw_bismuth": "Raw Bismuth",
+
+  "block.firstmod_mdj.bismuth_block": "Block of Bismuth",
+  "block.firstmod_mdj.bismuth_ore": "Bismuth Ore",
+  "block.firstmod_mdj.bismuth_bricks": "Bismuth Bricks",
+
+  "creativetab.firstmod_mdj.bismuth_items": "Bismuth Items",
+  "creativetab.firstmod_mdj.bismuth_blocks": "Bismuth Blocks"
 }
