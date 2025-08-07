@@ -1,0 +1,48 @@
+{
+  "item.firstmod_mdj.bismuth": "Bismuth",
+  "item.firstmod_mdj.raw_bismuth": "Raw Bismuth",
+  "item.firstmod_mdj.chisel": "Chisel",
+
+  "item.firstmod_mdj.radish": "Radish",
+
+  "item.firstmod_mdj.frostfire_ice": "Frostfire Ice",
+  "item.firstmod_mdj.starlight_ashes": "Starlight Ashes",
+
+  "item.firstmod_mdj.bismuth_sword": "Bismuth Sword",
+  "item.firstmod_mdj.bismuth_pickaxe": "Bismuth Pickaxe",
+  "item.firstmod_mdj.bismuth_shovel": "Bismuth Shovel",
+  "item.firstmod_mdj.bismuth_axe": "Bismuth Axe",
+  "item.firstmod_mdj.bismuth_hoe": "Bismuth Hoe",
+
+  "item.firstmod_mdj.bismuth_hammer": "Bismuth Hammer",
+
+
+  "block.firstmod_mdj.bismuth_block": "Block of Bismuth",
+  "block.firstmod_mdj.bismuth_ore": "Bismuth Ore",
+  "block.firstmod_mdj.bismuth_bricks": "Bismuth Bricks",
+
+  "block.firstmod_mdj.magic_block": "Magic Block",
+
+  "block.firstmod_mdj.bismuth_stairs": "Bismuth Stairs",
+  "block.firstmod_mdj.bismuth_slab": "Bismuth Slab",
+
+  "block.firstmod_mdj.bismuth_button": "Bismuth Button",
+  "block.firstmod_mdj.bismuth_pressure_plate": "Bismuth Pressure Plate",
+
+  "block.firstmod_mdj.bismuth_fence": "Bismuth Fence",
+  "block.firstmod_mdj.bismuth_fence_gate": "Bismuth Fence Gate",
+  "block.firstmod_mdj.bismuth_wall": "Bismuth Wall",
+
+  "block.firstmod_mdj.bismuth_door": "Bismuth Door",
+  "block.firstmod_mdj.bismuth_trapdoor": "Bismuth Trapdoor",
+
+  "block.firstmod_mdj.bismuth_lamp": "Bismuth Lamp",
+
+  "creativetab.firstmod_mdj.bismuth_items": "Bismuth Items",
+  "creativetab.firstmod_mdj.bismuth_blocks": "Bismuth Blocks",
+
+  "tooltip.firstmod_mdj.magic_block.tooltip": "This Block is very §bMAGICAL§r",
+  "tooltip.firstmod_mdj.chisel.shift_down": "Left-click for chiseling into Bricks",
+  "tooltip.firstmod_mdj.chisel": "Press §eShift§r for more information",
+  "tooltip.firstmod_mdj.radish.tooltip": "Taste like radish"
+}
