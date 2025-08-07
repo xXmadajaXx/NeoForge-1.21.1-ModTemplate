@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "firstmod_mdj:block/bismuth_block"
-  }
-}

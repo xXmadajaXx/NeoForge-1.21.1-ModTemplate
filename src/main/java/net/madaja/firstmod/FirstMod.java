@@ -1,6 +1,7 @@
 package net.madaja.firstmod;
 
 import net.madaja.firstmod.block.ModBlocks;
+import net.madaja.firstmod.component.ModDataComponents;
 import net.madaja.firstmod.item.ModCreativeModeTabs;
 import net.madaja.firstmod.item.ModItems;
 import org.slf4j.Logger;
@@ -45,6 +46,8 @@ public class FirstMod {
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+
+        ModDataComponents.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
