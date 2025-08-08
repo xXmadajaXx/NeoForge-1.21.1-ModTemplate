@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "template_mod_id:block/bismuth_block"
+    }
+  }
+}
