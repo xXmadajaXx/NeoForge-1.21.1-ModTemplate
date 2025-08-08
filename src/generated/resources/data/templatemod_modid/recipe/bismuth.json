@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "templatemod_modid:bismuth_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "templatemod_modid:bismuth"
+  }
+}
